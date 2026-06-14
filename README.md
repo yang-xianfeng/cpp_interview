@@ -25,6 +25,8 @@
 ## 文档职责
 
 - `README.md`：只定义项目边界与总目标
+- `REVIEW_STRATEGY.md`：只定义复习主线、项目策略与阶段判断
+- `TASK_BOARD.md`：只定义总任务、当前进度、执行 SOP 与冲刺安排
 - `PROJECT_GUIDE.md`：只定义入口与阅读顺序
 - `ROLE.md`：只定义角色与工作标准
 - `AGENT.md`：只定义执行方式与输出规则

@@ -5,11 +5,13 @@
 ## 先看什么
 
 1. [README.md](README.md)：确认项目边界。
-2. [ROLE.md](ROLE.md)：确认工作视角和目标。
-3. [AGENT.md](AGENT.md)：确认执行方式。
-4. [CANDIDATE_PROFILE.md](CANDIDATE_PROFILE.md)：确认候选人背景与求职边界。
-5. [notes/README.md](notes/README.md)：进入复习主线。
-6. [docs/README.md](docs/README.md)：进入流程文档。
+2. [REVIEW_STRATEGY.md](REVIEW_STRATEGY.md)：确认复习主线与项目策略。
+3. [TASK_BOARD.md](TASK_BOARD.md)：确认总任务、当前进度与执行 SOP。
+4. [ROLE.md](ROLE.md)：确认工作视角和目标。
+5. [AGENT.md](AGENT.md)：确认执行方式。
+6. [CANDIDATE_PROFILE.md](CANDIDATE_PROFILE.md)：确认候选人背景与求职边界。
+7. [notes/README.md](notes/README.md)：进入复习主线。
+8. [docs/README.md](docs/README.md)：进入流程文档。
 
 ## 在哪里工作
 
@@ -19,10 +21,10 @@
 
 ## 怎么推进
 
-- 知识复习：从 `notes/cleaned/00-总览与策略.md` 开始，按编号顺序推进。
+- 知识复习：先看 [REVIEW_STRATEGY.md](REVIEW_STRATEGY.md)，再从 `notes/cleaned/01-C语言笔记.md` 开始按编号顺序推进。
 - 复习方式：不是只做排版整理，而是结合经典资料、源码、面试追问和工作案例做导师增强。
 - 项目包装：固定围绕 `异步任务调度 / 中转网关` 与 `通信协议接入 / 协议转换网关` 两段项目推进，当前以 `23 / 25 / 26` 作为素材输入，不直接沿用旧项目标题。
-- 面试准备：重点关注 `30-面试经验.md`、`31-面试简历.md`、`32-任务与冲刺计划.md`。
+- 面试准备：重点关注 `30-面试经验.md`、`31-面试简历.md` 与 [TASK_BOARD.md](TASK_BOARD.md)。
 - 流程规范：统一从 `docs/` 进入，不在多个入口重复维护。
 
 ## 当前优先级
@@ -35,10 +37,10 @@
 ## 当前执行策略
 
 - 当前批次不急着全面重写 `23 / 25 / 26 / 31`，先把总目标、阶段任务和执行顺序固定。
-- 复习入口从 `00 -> 01 -> 02 -> ...` 顺序推进，先补基础和表达地基，再进入项目重构。
-- `32-任务与冲刺计划.md` 当前优先作为任务计划和阶段检查表使用，不只当最后冲刺清单。
-- 等 `00 -> 11` 这批主线补完后，再集中进入 `23 / 25 / 26` 的项目细化。
-- 等项目主线成型后，再集中进入 `31 / 32` 的简历与面试表达。
+- 复习入口从 `REVIEW_STRATEGY -> 01 -> 02 -> ...` 顺序推进，先补基础和表达地基，再进入项目重构。
+- [TASK_BOARD.md](TASK_BOARD.md) 当前优先作为任务计划和阶段检查表使用，不只当最后冲刺清单。
+- 等 `REVIEW_STRATEGY -> 01 -> 11` 这批主线补完后，再集中进入 `23 / 25 / 26` 的项目细化。
+- 等项目主线成型后，再集中进入 `31 / 30 + TASK_BOARD` 的简历与面试表达。
 
 ## 维护规则
 

@@ -3,11 +3,6 @@
   "output_dir": "/home/ub/cx_ws/cpp_interview/notes/cleaned",
   "download_images": false,
   "files": {
-    "00-总览与策略.md": {
-      "br_tags_replaced": 2,
-      "yuque_anchors_removed": 7,
-      "images": []
-    },
     "01-C语言笔记.md": {
       "br_tags_replaced": 276,
       "yuque_anchors_removed": 126,
@@ -2863,17 +2858,12 @@
       "br_tags_replaced": 7,
       "yuque_anchors_removed": 1,
       "images": []
-    },
-    "32-任务与冲刺计划.md": {
-      "br_tags_replaced": 0,
-      "yuque_anchors_removed": 0,
-      "images": []
     }
   },
   "summary": {
-    "markdown_files": 33,
-    "br_tags_replaced": 2231,
-    "yuque_anchors_removed": 925,
+    "markdown_files": 31,
+    "br_tags_replaced": 2229,
+    "yuque_anchors_removed": 918,
     "image_urls_sanitized": 380,
     "images_downloaded": 0
   }
